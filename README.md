@@ -303,7 +303,7 @@ Until the manuscript is published, cite the manuscript and this release.  Fill
 the placeholders in `CITATION.cff` and cite:
 
 ```text
-[AUTHOR NAMES] (2026). MGL-DINOv2: leakage-audited mineral recognition on
+MGL-DINOv2: leakage-audited mineral recognition on
 Minet v2 (Version 1.0.0) [Computer software]. [REPOSITORY URL]
 ```
 
