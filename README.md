@@ -10,7 +10,8 @@ derived tables, training/evaluation code, the 15 released `test_preds.npz`
 files, the result tables, and figure-generation scripts.  It does not contain
 the Minet v2 photographs or model checkpoints.
 
-* Derived data-only archive: `[ZENODO DOI]` (see also `docs/DATA_PACKAGE.md`)
+* Companion derived data-only package: `mgl-dinov2-data` (directory prepared
+  alongside this repository; see also `docs/DATA_PACKAGE.md`)
 * Companion manuscript: under review
 * Licence: MIT (code and derived tables); Minet v2 images remain under CC BY 4.0
 
@@ -40,7 +41,7 @@ mgl-dinov2/
 ├── docs/
 │   ├── USER_GUIDE.md            # script-by-script input/output/options/errors
 │   ├── CODE_INVENTORY.md        # inclusion/exclusion list and dependency analysis
-│   └── DATA_PACKAGE.md          # relationship to the Zenodo data package
+│   └── DATA_PACKAGE.md          # relationship to the derived data package
 └── examples/
     ├── generate_dummy.py        # creates 70 synthetic images
     ├── TUTORIAL.md              # CPU walk-through: audit → train 1 epoch → eval → figures
@@ -119,9 +120,9 @@ data/raw/minet_v2/
 The manifests in `data/` use paths relative to the project root, e.g.
 `data/raw/minet_v2/Minet 5640 Images/biotite/C1_01_00.jpeg`.  The original
 images are not redistributed here; `data/` contains only derived CSV/JSON/NPY
-tables and the split manifests.  The Zenodo data package
-(`mgl-dinov2-data`, `[ZENODO DOI]`) contains the same manifests, pHash groups,
-audit tables and MD5 checks.
+tables and the split manifests.  The companion derived data-only package
+(`mgl-dinov2-data`) contains the same manifests, pHash groups, audit tables
+and MD5 checks.
 
 ## Quick verification (no images or weights required)
 
@@ -307,6 +308,6 @@ MGL-DINOv2: leakage-audited mineral recognition on
 Minet v2 (Version 1.0.0) [Computer software]. [REPOSITORY URL]
 ```
 
-The derived data package (`mgl-dinov2-data`) should be cited with its Zenodo
-DOI `[ZENODO DOI]`.  Minet v2 itself must be cited to its Kaggle record and is
-licensed CC BY 4.0.
+The companion derived data-only package (`mgl-dinov2-data`) should be cited
+together with this repository and the manuscript.  Minet v2 itself must be
+cited to its Kaggle record and is licensed CC BY 4.0.

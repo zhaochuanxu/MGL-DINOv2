@@ -1,6 +1,6 @@
-# Relationship to the Zenodo data package
+# Relationship to the derived data package
 
-The code repository and the data-only archive are separate uploads:
+The code repository and the derived data-only package are separate deliverables:
 
 * **Code repository** (`mgl-dinov2`, this directory): scripts, split manifests,
   audit tables, 15 `test_preds.npz` files, per-run metrics/metadata/logs,
