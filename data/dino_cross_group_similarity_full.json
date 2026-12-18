@@ -1,0 +1,26 @@
+{
+  "split": "full",
+  "n_images": 5419,
+  "n_groups": 2056,
+  "n_cross_group_pairs": 14669299,
+  "n_within_group_pairs": 10772,
+  "cross_group_similarity_quantiles": {
+    "50": 0.3996,
+    "90": 0.6599,
+    "95": 0.7138,
+    "99": 0.7959,
+    "99.9": 0.8688
+  },
+  "within_group_similarity_median": 1.0,
+  "cross_group_pairs_above": {
+    ">0.85": 28844,
+    ">0.90": 3123,
+    ">0.95": 172
+  },
+  "cross_group_fraction_above": {
+    ">0.85": 0.00197,
+    ">0.90": 0.00021,
+    ">0.95": 1e-05
+  },
+  "model": "vit_base_patch14_dinov2.lvd142m (frozen, CLS, cosine)"
+}

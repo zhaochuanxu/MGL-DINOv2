@@ -1,0 +1,60 @@
+{
+  "images_after_gif_conversion": 5642,
+  "gif_converted": [],
+  "cross_class_duplicates_removed": 223,
+  "cross_class_groups": 25,
+  "cross_class_group_labels": [
+    "biotite|muscovite",
+    "biotite|muscovite",
+    "biotite|bornite|muscovite",
+    "biotite|quartz",
+    "biotite|muscovite",
+    "biotite|muscovite",
+    "biotite|quartz",
+    "biotite|muscovite",
+    "biotite|muscovite",
+    "biotite|muscovite",
+    "biotite|muscovite|quartz",
+    "biotite|muscovite",
+    "biotite|muscovite",
+    "biotite|muscovite",
+    "biotite|muscovite",
+    "biotite|muscovite",
+    "bornite|muscovite",
+    "bornite|chrysocolla",
+    "chrysocolla|malachite",
+    "chrysocolla|malachite",
+    "chrysocolla|malachite",
+    "chrysocolla|malachite",
+    "chrysocolla|malachite",
+    "pyrite|quartz",
+    "pyrite|quartz"
+  ],
+  "images_final": 5419,
+  "phash_threshold_hamming": 4,
+  "near_dup_pairs": 11799,
+  "exact_hash_duplicate_groups": 802,
+  "groups_total": 2056,
+  "groups_with_multiple_images": 777,
+  "images_in_multi_groups": 4140,
+  "split_counts": {
+    "train": 3789,
+    "val": 816,
+    "test": 814
+  },
+  "split_ratio_actual": {
+    "train": 0.6992,
+    "val": 0.1506,
+    "test": 0.1502
+  },
+  "class_counts": {
+    "biotite": 969,
+    "bornite": 414,
+    "chrysocolla": 526,
+    "malachite": 969,
+    "muscovite": 308,
+    "pyrite": 1071,
+    "quartz": 1162
+  },
+  "seed": 42
+}

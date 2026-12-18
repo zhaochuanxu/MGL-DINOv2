@@ -1,0 +1,150 @@
+{
+  "accuracy": 0.7371007371007371,
+  "macro_f1": 0.7063075976752151,
+  "weighted_f1": 0.7375641345232317,
+  "per_class": {
+    "biotite": {
+      "precision": 0.7703703703703704,
+      "recall": 0.7123287671232876,
+      "f1": 0.7402135231316725,
+      "support": 146
+    },
+    "bornite": {
+      "precision": 0.6031746031746031,
+      "recall": 0.6129032258064516,
+      "f1": 0.608,
+      "support": 62
+    },
+    "chrysocolla": {
+      "precision": 0.8313253012048193,
+      "recall": 0.8734177215189873,
+      "f1": 0.8518518518518519,
+      "support": 79
+    },
+    "malachite": {
+      "precision": 0.8194444444444444,
+      "recall": 0.8082191780821918,
+      "f1": 0.8137931034482758,
+      "support": 146
+    },
+    "muscovite": {
+      "precision": 0.39655172413793105,
+      "recall": 0.5,
+      "f1": 0.4423076923076923,
+      "support": 46
+    },
+    "pyrite": {
+      "precision": 0.7942857142857143,
+      "recall": 0.8633540372670807,
+      "f1": 0.8273809523809523,
+      "support": 161
+    },
+    "quartz": {
+      "precision": 0.6987179487179487,
+      "recall": 0.6264367816091954,
+      "f1": 0.6606060606060606,
+      "support": 174
+    }
+  },
+  "confusion_matrix": [
+    [
+      104,
+      8,
+      0,
+      0,
+      7,
+      7,
+      20
+    ],
+    [
+      5,
+      38,
+      5,
+      4,
+      0,
+      10,
+      0
+    ],
+    [
+      3,
+      0,
+      69,
+      4,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      9,
+      9,
+      118,
+      0,
+      1,
+      9
+    ],
+    [
+      5,
+      1,
+      0,
+      0,
+      23,
+      11,
+      6
+    ],
+    [
+      0,
+      6,
+      0,
+      6,
+      0,
+      139,
+      10
+    ],
+    [
+      18,
+      1,
+      0,
+      12,
+      28,
+      6,
+      109
+    ]
+  ],
+  "n_samples": 814,
+  "run_name": "resnet50",
+  "split": "test",
+  "checkpoint_epoch": 7,
+  "top_confusions": [
+    {
+      "true": "quartz",
+      "pred": "muscovite",
+      "count": 28,
+      "rate_of_true_class": 0.16091954022988506
+    },
+    {
+      "true": "biotite",
+      "pred": "quartz",
+      "count": 20,
+      "rate_of_true_class": 0.136986301369863
+    },
+    {
+      "true": "quartz",
+      "pred": "biotite",
+      "count": 18,
+      "rate_of_true_class": 0.10344827586206896
+    },
+    {
+      "true": "quartz",
+      "pred": "malachite",
+      "count": 12,
+      "rate_of_true_class": 0.06896551724137931
+    },
+    {
+      "true": "muscovite",
+      "pred": "pyrite",
+      "count": 11,
+      "rate_of_true_class": 0.2391304347826087
+    }
+  ]
+}

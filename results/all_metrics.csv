@@ -1,0 +1,25 @@
+model,seed,adaptation,total_params,trainable_params,accuracy,macro_f1,weighted_f1,best_epoch,f1_biotite,f1_bornite,f1_chrysocolla,f1_malachite,f1_muscovite,f1_pyrite,f1_quartz
+ResNet-50,42,timm resnet50,,,0.737101,0.706308,0.737564,7,0.740214,0.608,0.851852,0.813793,0.442308,0.827381,0.660606
+DINOv2 ViT-B/14 (linear),42,linear probe,,,0.738329,0.700241,0.734096,17,0.788462,0.682927,0.571429,0.781457,0.545455,0.829971,0.701987
+DINOv2 ViT-B/14 (full FT),42,full fine-tune,86585095,86585095,0.796069,0.781428,0.806492,6,0.8,0.894309,0.819277,0.902778,0.450331,0.92163,0.681672
+ConvNeXt-Tiny,42,full fine-tune,27825511,27825511,0.767813,0.757775,0.766878,13,0.772881,0.780488,0.850299,0.83612,0.583333,0.832298,0.649007
+Swin-Tiny,42,full fine-tune,27524737,27524737,0.765356,0.746295,0.764616,8,0.826087,0.715232,0.742857,0.82963,0.617021,0.81337,0.679868
+DenseNet-201,42,full fine-tune,18106375,18106375,0.755528,0.728398,0.765914,11,0.827068,0.598802,0.790123,0.821429,0.508197,0.8,0.753165
+E1: LoRA + linear,42,PEFT,87027463,447751,0.781327,0.741567,0.78902,2,0.728522,0.672269,0.779874,0.922559,0.421875,0.873418,0.792453
+E2: LoRA + MGL,42,PEFT,87626892,1047180,0.782555,0.753471,0.789909,3,0.779026,0.715596,0.740741,0.85614,0.522388,0.890323,0.770083
+E3: + logit-adjusted CE,42,PEFT,87626892,1047180,0.777641,0.748572,0.784722,2,0.695312,0.735294,0.829268,0.875421,0.437956,0.909657,0.757098
+ConvNeXt-Tiny,42,3-seed run,,,0.767813,0.757775,0.766878,,,,,,,,
+ConvNeXt-Tiny,100,3-seed run,,,0.769042,0.751108,0.774881,,,,,,,,
+ConvNeXt-Tiny,2024,3-seed run,,,0.732187,0.715626,0.740973,,,,,,,,
+ConvNeXt-Tiny,mean,3-seed aggregate,,,0.756347,0.741503,0.760911,,,,,,,,
+ConvNeXt-Tiny,std,3-seed aggregate,,,0.020933,0.022657,0.017724,,,,,,,,
+MGL-DINOv2-Stable,42,3-seed run,,,0.814496,0.775257,0.81364,,,,,,,,
+MGL-DINOv2-Stable,100,3-seed run,,,0.798526,0.774102,0.804185,,,,,,,,
+MGL-DINOv2-Stable,2024,3-seed run,,,0.835381,0.819086,0.834646,,,,,,,,
+MGL-DINOv2-Stable,mean,3-seed aggregate,,,0.816134,0.789482,0.81749,,,,,,,,
+MGL-DINOv2-Stable,std,3-seed aggregate,,,0.018482,0.025644,0.015591,,,,,,,,
+MGL-DINOv2-Stable vs ConvNeXt-Tiny,42,"paired: mcnemar_W=93 mcnemar_L=55 p=0.002244 d_acc=0.0467 d_macro=0.0175 ci95=[-0.0533,0.0900]",,,0.0467,0.0175,,,,,,,,,
+MGL-DINOv2-Stable vs ConvNeXt-Tiny,100,"paired: mcnemar_W=80 mcnemar_L=56 p=0.048183 d_acc=0.0295 d_macro=0.0230 ci95=[-0.0404,0.0847]",,,0.0295,0.023,,,,,,,,,
+MGL-DINOv2-Stable vs ConvNeXt-Tiny,2024,"paired: mcnemar_W=128 mcnemar_L=44 p=0.000000 d_acc=0.1032 d_macro=0.1035 ci95=[0.0286,0.1728]",,,0.1032,0.1035,,,,,,,,,
+leakage control group-split audited,42,leakage control,,,0.814496,0.775257,0.81364,,,,,,,,
+leakage control random-split leaky,42,leakage control,,,0.944717,0.923443,0.943486,,,,,,,,

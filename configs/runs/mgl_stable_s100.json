@@ -1,0 +1,33 @@
+{
+  "run_name": "mgl_stable_s100",
+  "model": "mgl_dinov2_stable",
+  "arch": "dinov2_mgl",
+  "use_mgl": true,
+  "seed": 100,
+  "epochs_requested": 25,
+  "epochs_run": 13,
+  "best_epoch": 5,
+  "best_val_macro_f1_ema": 0.784394756071406,
+  "best_val_macro_f1_live": 0.7616237511301482,
+  "lora_lr": 5e-05,
+  "head_lr": 0.0003,
+  "weight_decay": 0.05,
+  "warmup_epochs": 1,
+  "label_smoothing": 0.1,
+  "ema_decay": 0.995,
+  "loss": "ce_label_smoothing",
+  "logit_adjustment": false,
+  "batch_size_final": 32,
+  "workers": 0,
+  "total_params": 87626892,
+  "trainable_params": 1047180,
+  "trainable_ratio": 0.011950440967368784,
+  "final_block_weights": [
+    0.22529999911785126,
+    0.2312999963760376,
+    0.2492000013589859,
+    0.29420000314712524
+  ],
+  "train_time_sec": 735.6,
+  "amp": true
+}

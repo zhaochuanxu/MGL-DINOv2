@@ -1,0 +1,5 @@
+threshold,near_dup_pairs,components_total,components_multi_image,images_in_multi_image_components,cross_class_components,images_in_cross_class_components,max_component_size,components_ge_10,components_ge_20,median_multi_component_size
+0,11795,2082,802,4362,25,223,17,14,0,6.0
+2,11795,2082,802,4362,25,223,17,14,0,6.0
+4,11799,2081,802,4363,25,223,17,14,0,6.0
+6,11858,2078,802,4366,27,240,17,15,0,6.0

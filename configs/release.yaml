@@ -1,0 +1,4 @@
+# Project-root configuration read by src/config.py.
+# Leave as "." to use this repository's data/ and results/ directories.
+# MGL_PROJECT_ROOT (environment variable) takes precedence over this file.
+project_root: "."

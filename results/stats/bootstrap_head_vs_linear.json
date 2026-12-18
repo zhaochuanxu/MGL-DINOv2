@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "n_test_images": 814,
+    "n_groups": 306,
+    "mean_group_size": 2.66,
+    "max_group_size": 9,
+    "n_boot": 2000,
+    "bootstrap_seed": 42,
+    "resampling_unit": "group_id",
+    "ci_method": "percentile 2.5/97.5, paired bootstrap resampling the 306 test group_ids with replacement",
+    "mcnemar": "exact two-sided binomial test on discordant pairs (wins = model A correct & B wrong; losses = A wrong & B correct)",
+    "merged_method": "each bootstrap draw resamples 306 groups; per-seed delta recomputed on the resampled images and averaged across the three seeds; McNemar merged p from summed discordant counts across seeds (descriptive, seeds share test images)",
+    "source_files": {
+      "stable_42": "experiments/stage4/mgl_stable_s42/test_preds.npz",
+      "stable_100": "experiments/stage4/mgl_stable_s100/test_preds.npz",
+      "stable_2024": "experiments/stage4/mgl_stable_s2024/test_preds.npz",
+      "convnext_42": "experiments/baselines/convnext_tiny/test_preds.npz",
+      "convnext_100": "experiments/baselines/convnext_tiny_s100/test_preds.npz",
+      "convnext_2024": "experiments/baselines/convnext_tiny_s2024/test_preds.npz",
+      "linear_42": "experiments/stage4_linear_ablation/s42/test_preds.npz",
+      "linear_100": "experiments/stage4_linear_ablation/s100/test_preds.npz",
+      "linear_2024": "experiments/stage4_linear_ablation/s2024/test_preds.npz"
+    }
+  },
+  "stable_vs_linear": {
+    "status": "unavailable",
+    "reason": "The original linear-head ablation run directory contains only summary.json with aggregate test_acc and test_macro_f1; no per-image test_preds.npz or best.pt was saved for any seed. Paired image-level bootstrap and McNemar tests are therefore unavailable; the aggregate values are recorded in linear_ablation_summary.json.",
+    "missing_paths": [
+      "experiments/stage4_linear_ablation/s42/test_preds.npz",
+      "experiments/stage4_linear_ablation/s100/test_preds.npz",
+      "experiments/stage4_linear_ablation/s2024/test_preds.npz"
+    ],
+    "available_files": [],
+    "available_summary": {
+      "runs": [
+        {
+          "seed": 42,
+          "best_ep": 15,
+          "test_acc": 0.7727272727272727,
+          "test_macro_f1": 0.7512141393520204,
+          "time_min": 15.239031457901001
+        },
+        {
+          "seed": 100,
+          "best_ep": 14,
+          "test_acc": 0.7862407862407862,
+          "test_macro_f1": 0.7565678060311993,
+          "time_min": 14.799385273456574
+        },
+        {
+          "seed": 2024,
+          "best_ep": 6,
+          "test_acc": 0.8292383292383292,
+          "test_macro_f1": 0.8109408554343656,
+          "time_min": 9.97773645321528
+        }
+      ],
+      "mean_acc": 0.7960687960687961,
+      "std_acc": 0.029509612160845966,
+      "mean_macro_f1": 0.7729076002725285,
+      "std_macro_f1": 0.033046358504107455
+    }
+  },
+  "stable_vs_convnext": {
+    "per_seed": [
+      {
+        "seed": 42,
+        "n": 814,
+        "acc_stable": 0.814496,
+        "acc_convnext": 0.767813,
+        "macro_f1_stable": 0.775257,
+        "macro_f1_convnext": 0.757775,
+        "delta_acc": 0.046683,
+        "delta_macro_f1": 0.017482,
+        "ci95_delta_acc": [
+          -0.022761,
+          0.11694
+        ],
+        "ci95_delta_macro_f1": [
+          -0.05326,
+          0.090001
+        ],
+        "ci_width_delta_macro_f1": 0.1433,
+        "mcnemar_wins": 93,
+        "mcnemar_losses": 55,
+        "mcnemar_exact_p": 0.002244
+      },
+      {
+        "seed": 100,
+        "n": 814,
+        "acc_stable": 0.798526,
+        "acc_convnext": 0.769042,
+        "macro_f1_stable": 0.774102,
+        "macro_f1_convnext": 0.751108,
+        "delta_acc": 0.029484,
+        "delta_macro_f1": 0.022995,
+        "ci95_delta_acc": [
+          -0.037126,
+          0.092574
+        ],
+        "ci95_delta_macro_f1": [
+          -0.040448,
+          0.084687
+        ],
+        "ci_width_delta_macro_f1": 0.1251,
+        "mcnemar_wins": 80,
+        "mcnemar_losses": 56,
+        "mcnemar_exact_p": 0.048183
+      },
+      {
+        "seed": 2024,
+        "n": 814,
+        "acc_stable": 0.835381,
+        "acc_convnext": 0.732187,
+        "macro_f1_stable": 0.819086,
+        "macro_f1_convnext": 0.715626,
+        "delta_acc": 0.103194,
+        "delta_macro_f1": 0.10346,
+        "ci95_delta_acc": [
+          0.024901,
+          0.177319
+        ],
+        "ci95_delta_macro_f1": [
+          0.028587,
+          0.172788
+        ],
+        "ci_width_delta_macro_f1": 0.1442,
+        "mcnemar_wins": 128,
+        "mcnemar_losses": 44,
+        "mcnemar_exact_p": 0.0
+      }
+    ],
+    "merged": {
+      "mean_delta_acc": 0.059787,
+      "std_delta_acc_ddof1": 0.038563,
+      "ci95_delta_acc": [
+        0.008499,
+        0.109748
+      ],
+      "mean_delta_macro_f1": 0.047979,
+      "std_delta_macro_f1_ddof1": 0.048127,
+      "ci95_delta_macro_f1": [
+        -0.003318,
+        0.097975
+      ],
+      "pooled_wins": 301,
+      "pooled_losses": 155,
+      "mcnemar_exact_p_pooled_discordant": 0.0
+    }
+  }
+}

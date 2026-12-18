@@ -1,0 +1,155 @@
+{
+  "sources": [
+    "experiments/data_audit/phash_threshold_sensitivity.json",
+    "experiments/data_audit/phash_threshold_sensitivity.csv",
+    "experiments/data_audit/dino_cross_group_similarity_full.json",
+    "experiments/data_audit/dino_cross_group_similarity_test.json"
+  ],
+  "n_images": 5642,
+  "phash_threshold": [
+    {
+      "hamming_threshold": 0,
+      "deployed": false,
+      "near_dup_pairs": 11795,
+      "components_total": 2082,
+      "components_multi_image": 802,
+      "images_in_multi_image_components": 4362,
+      "images_in_multi_image_pct": 77.31,
+      "cross_class_components": 25,
+      "images_in_cross_class_components": 223,
+      "images_in_cross_class_pct": 3.95,
+      "max_component_size": 17,
+      "components_ge_10": 14,
+      "assignment_changed_vs_d4_frac": 0.0007,
+      "assignment_changed_vs_d4_images_approx": 4
+    },
+    {
+      "hamming_threshold": 2,
+      "deployed": false,
+      "near_dup_pairs": 11795,
+      "components_total": 2082,
+      "components_multi_image": 802,
+      "images_in_multi_image_components": 4362,
+      "images_in_multi_image_pct": 77.31,
+      "cross_class_components": 25,
+      "images_in_cross_class_components": 223,
+      "images_in_cross_class_pct": 3.95,
+      "max_component_size": 17,
+      "components_ge_10": 14,
+      "assignment_changed_vs_d4_frac": 0.0007,
+      "assignment_changed_vs_d4_images_approx": 4
+    },
+    {
+      "hamming_threshold": 4,
+      "deployed": true,
+      "near_dup_pairs": 11799,
+      "components_total": 2081,
+      "components_multi_image": 802,
+      "images_in_multi_image_components": 4363,
+      "images_in_multi_image_pct": 77.33,
+      "cross_class_components": 25,
+      "images_in_cross_class_components": 223,
+      "images_in_cross_class_pct": 3.95,
+      "max_component_size": 17,
+      "components_ge_10": 14,
+      "assignment_changed_vs_d4_frac": 0.0,
+      "assignment_changed_vs_d4_images_approx": 0
+    },
+    {
+      "hamming_threshold": 6,
+      "deployed": false,
+      "near_dup_pairs": 11858,
+      "components_total": 2078,
+      "components_multi_image": 802,
+      "images_in_multi_image_components": 4366,
+      "images_in_multi_image_pct": 77.38,
+      "cross_class_components": 27,
+      "images_in_cross_class_components": 240,
+      "images_in_cross_class_pct": 4.25,
+      "max_component_size": 17,
+      "components_ge_10": 15,
+      "assignment_changed_vs_d4_frac": 0.0019,
+      "assignment_changed_vs_d4_images_approx": 11
+    }
+  ],
+  "phash_pairwise_agreement": [
+    {
+      "pair": "d0_vs_d2",
+      "fraction_same_assignment": 1.0,
+      "fraction_changed": 0.0,
+      "images_changed_approx": 0
+    },
+    {
+      "pair": "d0_vs_d4",
+      "fraction_same_assignment": 0.9993,
+      "fraction_changed": 0.0007,
+      "images_changed_approx": 4
+    },
+    {
+      "pair": "d0_vs_d6",
+      "fraction_same_assignment": 0.9973,
+      "fraction_changed": 0.0027,
+      "images_changed_approx": 15
+    },
+    {
+      "pair": "d2_vs_d4",
+      "fraction_same_assignment": 0.9993,
+      "fraction_changed": 0.0007,
+      "images_changed_approx": 4
+    },
+    {
+      "pair": "d2_vs_d6",
+      "fraction_same_assignment": 0.9973,
+      "fraction_changed": 0.0027,
+      "images_changed_approx": 15
+    },
+    {
+      "pair": "d4_vs_d6",
+      "fraction_same_assignment": 0.9981,
+      "fraction_changed": 0.0019,
+      "images_changed_approx": 11
+    }
+  ],
+  "dino_cross_group": [
+    {
+      "corpus": "test",
+      "images": 814,
+      "groups": 306,
+      "cross_group_pairs": 329259,
+      "within_group_pairs": 1632,
+      "cross_cos_median": 0.4295,
+      "cross_cos_p90": 0.6729,
+      "cross_cos_p95": 0.7254,
+      "cross_cos_p99": 0.8039,
+      "cross_cos_p99_9": 0.8692,
+      "within_group_cos_median": 1.0,
+      "pairs_gt_0_85": 677,
+      "pct_gt_0_85": 0.206,
+      "pairs_gt_0_90": 9,
+      "pct_gt_0_90": 0.003,
+      "pairs_gt_0_95": 0,
+      "pct_gt_0_95": 0.0,
+      "model": "vit_base_patch14_dinov2.lvd142m (frozen, CLS, cosine)"
+    },
+    {
+      "corpus": "full_benchmark",
+      "images": 5419,
+      "groups": 2056,
+      "cross_group_pairs": 14669299,
+      "within_group_pairs": 10772,
+      "cross_cos_median": 0.3996,
+      "cross_cos_p90": 0.6599,
+      "cross_cos_p95": 0.7138,
+      "cross_cos_p99": 0.7959,
+      "cross_cos_p99_9": 0.8688,
+      "within_group_cos_median": 1.0,
+      "pairs_gt_0_85": 28844,
+      "pct_gt_0_85": 0.197,
+      "pairs_gt_0_90": 3123,
+      "pct_gt_0_90": 0.021,
+      "pairs_gt_0_95": 172,
+      "pct_gt_0_95": 0.001,
+      "model": "vit_base_patch14_dinov2.lvd142m (frozen, CLS, cosine)"
+    }
+  ]
+}

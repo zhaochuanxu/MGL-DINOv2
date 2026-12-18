@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Training outputs and checkpoints (large, not distributed)
+/runs/
+/examples/dummy/runs/
+
+# Generated figures and caches
+**/figures/output/
+data/img256/
+**/img256/
+
+# Synthetic smoke-test outputs
+examples/dummy/data/*.csv
+examples/dummy/data/*.json
+examples/dummy/data/*.npy
+examples/dummy/figures/output/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

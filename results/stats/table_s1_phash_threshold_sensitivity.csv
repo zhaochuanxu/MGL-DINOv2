@@ -1,0 +1,5 @@
+hamming_threshold,deployed,near_dup_pairs,components_total,components_multi_image,images_in_multi_image_components,images_in_multi_image_pct,cross_class_components,images_in_cross_class_components,images_in_cross_class_pct,max_component_size,components_ge_10,assignment_changed_vs_d4_frac,assignment_changed_vs_d4_images_approx
+0,False,11795,2082,802,4362,77.31,25,223,3.95,17,14,0.0007,4
+2,False,11795,2082,802,4362,77.31,25,223,3.95,17,14,0.0007,4
+4,True,11799,2081,802,4363,77.33,25,223,3.95,17,14,0.0,0
+6,False,11858,2078,802,4366,77.38,27,240,4.25,17,15,0.0019,11

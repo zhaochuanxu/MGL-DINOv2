@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived split, please cite the manuscript and this release."
+type: software
+title: "MGL-DINOv2: leakage-audited mineral recognition on Minet v2"
+version: "1.0.0"
+authors:
+  - family-names: "[AUTHOR NAME]"
+    given-names: "[AUTHOR NAME]"
+  - family-names: "[AUTHOR NAME]"
+    given-names: "[AUTHOR NAME]"
+  - family-names: "[AUTHOR NAME]"
+    given-names: "[AUTHOR NAME]"
+  - family-names: "[AUTHOR NAME]"
+    given-names: "[AUTHOR NAME]"
+  - family-names: "[AUTHOR NAME]"
+    given-names: "[AUTHOR NAME]"
+  - family-names: "[AUTHOR NAME]"
+    given-names: "[AUTHOR NAME]"
+  - family-names: "[AUTHOR NAME]"
+    given-names: "[AUTHOR NAME]"
+repository-code: "[REPOSITORY URL]"
+license: MIT
+keywords:
+  - mineral classification
+  - Minet v2
+  - DINOv2
+  - LoRA
+  - data leakage
+  - perceptual hashing

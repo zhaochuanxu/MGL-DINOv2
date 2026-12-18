@@ -1,0 +1,17 @@
+{
+  "run_name": "resnet50",
+  "model": "resnet50",
+  "timm_name": "resnet50",
+  "linear_probe": false,
+  "epochs_requested": 25,
+  "epochs_run": 14,
+  "best_epoch": 7,
+  "best_val_macro_f1": 0.7324622607659238,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_size_final": 32,
+  "workers": 0,
+  "seed": 42,
+  "train_time_sec": 791.2,
+  "amp": true
+}

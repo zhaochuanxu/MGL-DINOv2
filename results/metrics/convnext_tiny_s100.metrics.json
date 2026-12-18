@@ -1,0 +1,154 @@
+{
+  "accuracy": 0.769041769041769,
+  "macro_f1": 0.7511075597455532,
+  "weighted_f1": 0.7748812329312328,
+  "per_class": {
+    "biotite": {
+      "precision": 0.8852459016393442,
+      "recall": 0.7397260273972602,
+      "f1": 0.8059701492537313,
+      "support": 146
+    },
+    "bornite": {
+      "precision": 0.68,
+      "recall": 0.8225806451612904,
+      "f1": 0.7445255474452555,
+      "support": 62
+    },
+    "chrysocolla": {
+      "precision": 0.7634408602150538,
+      "recall": 0.8987341772151899,
+      "f1": 0.8255813953488372,
+      "support": 79
+    },
+    "malachite": {
+      "precision": 0.8333333333333334,
+      "recall": 0.7876712328767124,
+      "f1": 0.8098591549295775,
+      "support": 146
+    },
+    "muscovite": {
+      "precision": 0.4024390243902439,
+      "recall": 0.717391304347826,
+      "f1": 0.515625,
+      "support": 46
+    },
+    "pyrite": {
+      "precision": 0.88,
+      "recall": 0.8198757763975155,
+      "f1": 0.8488745980707395,
+      "support": 161
+    },
+    "quartz": {
+      "precision": 0.7532467532467533,
+      "recall": 0.6666666666666666,
+      "f1": 0.7073170731707317,
+      "support": 174
+    }
+  },
+  "confusion_matrix": [
+    [
+      108,
+      0,
+      0,
+      8,
+      9,
+      7,
+      14
+    ],
+    [
+      2,
+      51,
+      6,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      71,
+      7,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      9,
+      14,
+      115,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      33,
+      4,
+      7
+    ],
+    [
+      7,
+      7,
+      0,
+      0,
+      1,
+      132,
+      14
+    ],
+    [
+      4,
+      7,
+      1,
+      8,
+      32,
+      6,
+      116
+    ]
+  ],
+  "n_samples": 814,
+  "run_name": "convnext_tiny_s100",
+  "split": "test",
+  "checkpoint_epoch": 9,
+  "val_macro_f1_at_best": 0.77041177068491,
+  "total_params": 27825511,
+  "trainable_params": 27825511,
+  "mean_confidence": 0.9216442108154297,
+  "top_confusions": [
+    {
+      "true": "quartz",
+      "pred": "muscovite",
+      "count": 32,
+      "rate_of_true_class": 0.1839080459770115
+    },
+    {
+      "true": "biotite",
+      "pred": "quartz",
+      "count": 14,
+      "rate_of_true_class": 0.0958904109589041
+    },
+    {
+      "true": "malachite",
+      "pred": "chrysocolla",
+      "count": 14,
+      "rate_of_true_class": 0.0958904109589041
+    },
+    {
+      "true": "pyrite",
+      "pred": "quartz",
+      "count": 14,
+      "rate_of_true_class": 0.08695652173913043
+    },
+    {
+      "true": "biotite",
+      "pred": "muscovite",
+      "count": 9,
+      "rate_of_true_class": 0.06164383561643835
+    }
+  ]
+}

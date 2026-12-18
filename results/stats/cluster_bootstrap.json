@@ -1,0 +1,163 @@
+{
+  "sampling_unit": "group_id",
+  "n_test_images": 814,
+  "n_groups": 306,
+  "mean_group_size": 2.66,
+  "max_group_size": 9,
+  "n_boot": 2000,
+  "seed": 42,
+  "pairs": [
+    {
+      "model_a": "MGL s42",
+      "model_b": "ConvNeXt s42",
+      "delta_macro_f1": 0.0175,
+      "ci95_cluster_macro_f1": [
+        -0.0533,
+        0.09
+      ],
+      "delta_accuracy": 0.0467,
+      "ci95_cluster_accuracy": [
+        -0.0228,
+        0.1169
+      ],
+      "ci_width_macro_f1": 0.1433,
+      "excludes_zero": false,
+      "n_boot": 2000,
+      "n_groups": 306,
+      "seed": 42
+    },
+    {
+      "model_a": "MGL s100",
+      "model_b": "ConvNeXt s100",
+      "delta_macro_f1": 0.023,
+      "ci95_cluster_macro_f1": [
+        -0.0404,
+        0.0847
+      ],
+      "delta_accuracy": 0.0295,
+      "ci95_cluster_accuracy": [
+        -0.0371,
+        0.0926
+      ],
+      "ci_width_macro_f1": 0.1251,
+      "excludes_zero": false,
+      "n_boot": 2000,
+      "n_groups": 306,
+      "seed": 42
+    },
+    {
+      "model_a": "MGL s2024",
+      "model_b": "ConvNeXt s2024",
+      "delta_macro_f1": 0.1035,
+      "ci95_cluster_macro_f1": [
+        0.0286,
+        0.1728
+      ],
+      "delta_accuracy": 0.1032,
+      "ci95_cluster_accuracy": [
+        0.0249,
+        0.1773
+      ],
+      "ci_width_macro_f1": 0.1442,
+      "excludes_zero": true,
+      "n_boot": 2000,
+      "n_groups": 306,
+      "seed": 42
+    },
+    {
+      "model_a": "MGL s42",
+      "model_b": "DINOv2 full s42",
+      "delta_macro_f1": -0.0062,
+      "ci95_cluster_macro_f1": [
+        -0.0676,
+        0.0562
+      ],
+      "delta_accuracy": 0.0184,
+      "ci95_cluster_accuracy": [
+        -0.0409,
+        0.0818
+      ],
+      "ci_width_macro_f1": 0.1237,
+      "excludes_zero": false,
+      "n_boot": 2000,
+      "n_groups": 306,
+      "seed": 42
+    },
+    {
+      "model_a": "E2",
+      "model_b": "E1",
+      "delta_macro_f1": 0.0119,
+      "ci95_cluster_macro_f1": [
+        -0.0501,
+        0.0733
+      ],
+      "delta_accuracy": 0.0012,
+      "ci95_cluster_accuracy": [
+        -0.0651,
+        0.0681
+      ],
+      "ci_width_macro_f1": 0.1234,
+      "excludes_zero": false,
+      "n_boot": 2000,
+      "n_groups": 306,
+      "seed": 42
+    },
+    {
+      "model_a": "E3",
+      "model_b": "E2",
+      "delta_macro_f1": -0.0049,
+      "ci95_cluster_macro_f1": [
+        -0.0553,
+        0.0439
+      ],
+      "delta_accuracy": -0.0049,
+      "ci95_cluster_accuracy": [
+        -0.0546,
+        0.0468
+      ],
+      "ci_width_macro_f1": 0.0991,
+      "excludes_zero": false,
+      "n_boot": 2000,
+      "n_groups": 306,
+      "seed": 42
+    },
+    {
+      "model_a": "E2",
+      "model_b": "ConvNeXt s42",
+      "delta_macro_f1": -0.0043,
+      "ci95_cluster_macro_f1": [
+        -0.0697,
+        0.0639
+      ],
+      "delta_accuracy": 0.0147,
+      "ci95_cluster_accuracy": [
+        -0.0513,
+        0.0827
+      ],
+      "ci_width_macro_f1": 0.1336,
+      "excludes_zero": false,
+      "n_boot": 2000,
+      "n_groups": 306,
+      "seed": 42
+    },
+    {
+      "model_a": "E2",
+      "model_b": "DenseNet-201",
+      "delta_macro_f1": 0.0251,
+      "ci95_cluster_macro_f1": [
+        -0.0493,
+        0.1021
+      ],
+      "delta_accuracy": 0.027,
+      "ci95_cluster_accuracy": [
+        -0.0471,
+        0.1044
+      ],
+      "ci_width_macro_f1": 0.1514,
+      "excludes_zero": false,
+      "n_boot": 2000,
+      "n_groups": 306,
+      "seed": 42
+    }
+  ]
+}
